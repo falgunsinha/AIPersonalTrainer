@@ -1,4 +1,4 @@
-# Personal AI Trainer
+# AI Personal Trainer
 A personal trainer powered by AI.
 Workout assistance.
 Detect and Estimate the posture.
